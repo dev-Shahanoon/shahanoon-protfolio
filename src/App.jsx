@@ -88,7 +88,7 @@ function App() {
               </a>
 
               <a
-                href="/shahanoon_K_Resume.pdf"
+                href="/shahanoon_K_Resume.docx"
                 className="button secondary"
                 download
               >
